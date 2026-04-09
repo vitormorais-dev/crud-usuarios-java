@@ -24,7 +24,7 @@ Esse é um projeto de CRUD de usuários desenvolvido em JAVA utilizando interfac
 
 -Swing (Interface gráfica)
 
-- Gson (Manipulação de JSON)
+-Gson (Manipulação de JSON)
 
 ---
 
