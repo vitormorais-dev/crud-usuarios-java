@@ -7,9 +7,13 @@ Esse é um projeto de CRUD de usuários desenvolvido em JAVA utilizando interfac
 ##🛠️ Funcionalidades
 
 -Cadastrar usuários
+
 -Listagem de usuários em tabela
+
 -Edição de usuários
+
 -Remover usuários
+
 -Validação de dados(Email,Senha e Idade) 
 
 ---
@@ -17,7 +21,9 @@ Esse é um projeto de CRUD de usuários desenvolvido em JAVA utilizando interfac
 ##📦 Tecnologias utilizadas
 
 -JAVA
+
 -Swing (Interface gráfica)
+
 - Gson (Manipulação de JSON)
 
 ---
@@ -25,8 +31,10 @@ Esse é um projeto de CRUD de usuários desenvolvido em JAVA utilizando interfac
 ##▶️ Como executar o projeto
 
 1- Clonar o reposítorio
+
 2- Compilar:
 javac -cp "lib/gson-2.13.2.jar" -d . app/model/Usuario.java app/service/UsuarioService.java app/view/UsuarioView.java app/Main.java
+
 3- Executar:
 java -cp ".;lib/gson-2.13.2.jar" app.Main
 
